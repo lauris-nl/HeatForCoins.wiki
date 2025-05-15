@@ -36,7 +36,7 @@ This ESPHome project uses an **ESP32 DevKit v1** to control two heaters via a du
 |------------------------|----------|
 | Coin Acceptor 1        | GPIO18   |
 | Coin Acceptor 2        | GPIO19   |
-| Start/Stop Button 1    | GPIO21   |
+| Start/Stop Button 1    | GPIO23   |
 | Start/Stop Button 2    | GPIO22   |
 | TM1637 CLK (shared)    | GPIO33   |
 | TM1637 DIO (shared)    | GPIO25   |
