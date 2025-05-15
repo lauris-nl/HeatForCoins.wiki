@@ -45,16 +45,29 @@ This ESPHome project uses an **ESP32 DevKit v1** to control two heaters via a du
 | Solenoid Lock (Coin Box)     | GPIO13   | Activates the coinbox solenoid  |
 
 
-[Dual_HeatForCoints_devkitv1.yaml](https://github.com/lauris-nl/HeatForCoins/blob/main/Dual_HeatForCoints_devkitv1.yaml)
+
+
+
+![Circuit diagram](https://github.com/lauris-nl/HeatForCoins/raw/main/circuit_image.png)
+
+
+
+
+
+
 
 
 ---
 
 ## YAML Configuration
 
-You will need to copy the actual working ESPHome YAML configuration from your working system. Key elements to include:
+[Dual_HeatForCoints_devkitv1.yaml](https://github.com/lauris-nl/HeatForCoins/blob/main/Dual_HeatForCoints_devkitv1.yaml)
 
-- Two `pulse_counter` sensors for each coin acceptor  
-- Two `globals` for runtime per heater  
-- Two TM1637 `display` blocks with logic to show HH:MM and blink when running  
-- A `light` template for displ
+- Each TM1637 display has its own CLK and DIO pins — **no daisy-chaining**.
+- Displays show remaining paid heating time.
+- Coin values are detected via pulse count (configurable).
+- Integration with Home Assistant allows:
+  - Real-time display dimming (via adaptive lighting)
+  - Remote start/stop control
+  - Heater control via Somfy RTS
+  - Coinbox unlock via switch
