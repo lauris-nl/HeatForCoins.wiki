@@ -32,15 +32,21 @@ This ESPHome project uses an **ESP32 DevKit v1** to control two heaters via a du
 
 ## Wiring Summary
 
-| Function               | GPIO Pin |
-|------------------------|----------|
-| Coin Acceptor 1        | GPIO18   |
-| Coin Acceptor 2        | GPIO19   |
-| Start/Stop Button 1    | GPIO23   |
-| Start/Stop Button 2    | GPIO22   |
-| TM1637 CLK (shared)    | GPIO33   |
-| TM1637 DIO (shared)    | GPIO25   |
-| Solenoid output        | GPIO13   |
+| Function                      | GPIO Pin | Description                     |
+|------------------------------|----------|---------------------------------|
+| Coin Acceptor 1              | GPIO18   | Pulse input from coin slot 1    |
+| Coin Acceptor 2              | GPIO19   | Pulse input from coin slot 2    |
+| Start/Stop Button 1          | GPIO23   | Button for heater 1             |
+| Start/Stop Button 2          | GPIO22   | Button for heater 2             |
+| TM1637 CLK (Display 1)       | GPIO33   | Clock line for first display    |
+| TM1637 DIO (Display 1)       | GPIO25   | Data line for first display     |
+| TM1637 CLK (Display 2)       | GPIO35   | Clock line for second display   |
+| TM1637 DIO (Display 2)       | GPIO32   | Data line for second display    |
+| Solenoid Lock (Coin Box)     | GPIO13   | Activates the coinbox solenoid  |
+
+
+[Dual_HeatForCoints_devkitv1.yaml](https://github.com/lauris-nl/HeatForCoins/blob/main/Dual_HeatForCoints_devkitv1.yaml)
+
 
 ---
 
